@@ -1,10 +1,3 @@
-<p align="center">
-  <img alt="Evilginx2 Logo" src="media/img/evilginx2-logo-512.png" height="160" />
-  <p align="center">
-    <img alt="Evilginx2 Title" src="media/img/evilginx2-title-black-512.png" height="60" />
-  </p>
-</p>
-
 # Evilginx 3.7.3 - Private Dev Edition
 
 **Evilginx** is a man-in-the-middle attack framework used for phishing login credentials along with session cookies, which in turn allows to bypass 2-factor authentication protection.
@@ -36,6 +29,27 @@ Evilginx should be used only in legitimate penetration testing assignments with 
 - **Go 1.26.10+** — [Download Go](https://golang.org/dl/)
 - Linux or macOS (recommended for production deployments)
 - Ports 80, 443 (HTTPS proxy) and 53 (DNS) available
+
+### Download Pre-built Binaries
+
+The easiest way to get started — no Go toolchain required:
+
+1. Go to the [Releases page](https://github.com/0fukuAkz/Evilginx3/releases/latest)
+2. Download the binary for your platform:
+   - `evilginx-linux-amd64` — Linux x86_64 (most VPS/servers)
+   - `evilginx-linux-arm64` — Linux ARM64 (AWS Graviton, Raspberry Pi, etc.)
+3. Make it executable and run:
+
+```bash
+chmod +x evilginx-linux-amd64
+./evilginx-linux-amd64 -p ./phishlets
+```
+
+Verify the download against `checksums.txt` (also on the releases page):
+
+```bash
+sha256sum -c checksums.txt
+```
 
 ### Build from Source
 
